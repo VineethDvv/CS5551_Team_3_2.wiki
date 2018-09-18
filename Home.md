@@ -28,6 +28,22 @@ Login page:The login page is for mashup application in which user can login by g
 Register Page: If the user is signed in then user has to register and then login.Username, email and password are required to register. 
 
 
+output1 : ![](https://github.com/VineethDvv/CS5551_Team_3_2/blob/master/Login.PNG)
+
+output2 : ![](https://github.com/VineethDvv/CS5551_Team_3_2/blob/master/Login-validation.PNG)
+
+output3 : https://github.com/VineethDvv/CS5551_Team_3_2/blob/master/register.png
+
+output4 : ![](https://github.com/VineethDvv/CS5551_Team_3_2/blob/master/GoogleSignin.PNG)
+
+output5 : ![](https://github.com/VineethDvv/CS5551_Team_3_2/blob/master/Home.PNG)
+
+output6 : https://github.com/VineethDvv/CS5551_Team_3_2/blob/master/Knowledge%20API.PNG
+
+output7 : https://github.com/VineethDvv/CS5551_Team_3_2/blob/master/contact%20us.png
+
+![](https://github.com/VineethDvv/CS5551_Team_3_2/blob/master/about%20us.png)
+
 
 
 Created 3 Milestones and 5 Issues in Zen hub
@@ -52,20 +68,5 @@ Class Diagram for School library system:
 
 ![](https://github.com/NikithaPateel/CS5551_team_3_1_Lab_Assignment/blob/master/Library.png)
 
-output1 : ![](https://github.com/VineethDvv/CS5551_Team_3_2/blob/master/Login.PNG)
-
-output2 : ![](https://github.com/VineethDvv/CS5551_Team_3_2/blob/master/Login-validation.PNG)
-
-output3 : https://github.com/VineethDvv/CS5551_Team_3_2/blob/master/register.png
-
-output4 : ![](https://github.com/VineethDvv/CS5551_Team_3_2/blob/master/GoogleSignin.PNG)
-
-output5 : ![](https://github.com/VineethDvv/CS5551_Team_3_2/blob/master/Home.PNG)
-
-output6 : https://github.com/VineethDvv/CS5551_Team_3_2/blob/master/Knowledge%20API.PNG
-
-output7 : https://github.com/VineethDvv/CS5551_Team_3_2/blob/master/contact%20us.png
-
-![](https://github.com/VineethDvv/CS5551_Team_3_2/blob/master/about%20us.png)
 
 
